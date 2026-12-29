@@ -45,7 +45,7 @@
     "react-native-webview": ">=13.0.0"
   },
   "devDependencies": {
-    "@imksh/editor": "file:../editor",
+    "@imksh/editor": "^1.0.21",
     "@lexical/code": "^0.46.0",
     "@lexical/html": "^0.46.0",
     "@lexical/link": "^0.46.0",
@@ -73,5 +73,8 @@
     "type": "git",
     "url": "https://github.com/imksh/npm-packages/tree/main/editor-react-native"
   },
-  "homepage": "https://github.com/imksh/npm-packages/tree/main/editor-react-native#readme"
+  "homepage": "https://github.com/imksh/npm-packages/tree/main/editor-react-native#readme",
+  "publishConfig": {
+    "access": "public"
+  }
 }

@@ -1,6 +1,6 @@
 {
   "name": "@imksh/editor",
-  "version": "1.0.20",
+  "version": "1.0.21",
   "description": "A modern, reusable Lexical-based rich text editor for React.",
   "license": "MIT",
   "author": "Karan Kumar",
@@ -76,5 +76,8 @@
   "bugs": {
     "url": "https://github.com/imksh/editor/issues"
   },
-  "homepage": "https://github.com/imksh/npm-packages/tree/main/editor#readme"
+  "homepage": "https://github.com/imksh/npm-packages/tree/main/editor#readme",
+  "publishConfig": {
+    "access": "public"
+  }
 }
